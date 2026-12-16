@@ -1,0 +1,479 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 921ada4aabd56e14ca83743a092c82e7, type: 3}
+  m_Name: NarratorVoiceLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::VintageSecretRoom.NarratorVoiceLibrary
+  keeperIntegrationVersion: 1
+  entries:
+  - eventId: INTRO_01
+    clip: {fileID: 8300000, guid: 7dd0a391ad0217642aaf2fe02265b1e2, type: 3}
+    subtitle: 'Ah... you''re finally awake.
+
+
+      Welcome, my dear guest, to a world crafted by the rather intriguing mind of Firdaous Bakkali.
+
+
+      Quite an imagination she has, wouldn''t you agree?
+
+
+      Oh... you''ve noticed that the door is locked, haven''t you?
+
+
+      How terribly unfortunate.
+
+
+      Now... let''s see if you''re clever enough to escape her creation.'
+    subtitleVerified: 1
+    tone: 0
+    priority: 70
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: INTRO_02
+    clip: {fileID: 8300000, guid: 04ef782bf62fffe409b04d2069050ef8, type: 3}
+    subtitle: Five secrets. One door. Fifteen minutes. Show me what you're capable of. And remember... time is not your friend. Let the game begin.
+    subtitleVerified: 1
+    tone: 0
+    priority: 70
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: SOLVED_01
+    clip: {fileID: 8300000, guid: b9968fd0a97cbe544aa1933c82fe19dc, type: 3}
+    subtitle: Ah, music! Even after all these years, it remembers. One secret revealed.
+    subtitleVerified: 1
+    tone: 1
+    priority: 60
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: SOLVED_02
+    clip: {fileID: 8300000, guid: 1f202bb1c3c22204e9e715b4b1fbd4f7, type: 3}
+    subtitle: A keen eye! How refreshing. Most people look without truly seeing.
+    subtitleVerified: 1
+    tone: 2
+    priority: 60
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: SOLVED_03
+    clip: {fileID: 8300000, guid: 5b6c0e88115504b418b1fbd647cef342, type: 3}
+    subtitle: The king survives! Perhaps you are a better strategist than I imagined.
+    subtitleVerified: 1
+    tone: 1
+    priority: 60
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: SOLVED_04
+    clip: {fileID: 8300000, guid: 0ebc739eb4eecab498ad9284ce42862d, type: 3}
+    subtitle: Magnificent! A masterpiece restored! Beauty does have a way of surviving.
+    subtitleVerified: 1
+    tone: 2
+    priority: 60
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: SOLVED_05
+    clip: {fileID: 8300000, guid: ae95e0f0c39fcda40af4d76610057f8f, type: 3}
+    subtitle: Time remembers what we choose to forget. Another secret is yours.
+    subtitleVerified: 1
+    tone: 2
+    priority: 60
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_01_A
+    clip: {fileID: 8300000, guid: e31ed964fcb1df84aab80dfc8bb7fdcb, type: 3}
+    subtitle: Listen carefully... Some secrets are not written in words, but in music.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: silent-melody
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_01_B
+    clip: {fileID: 8300000, guid: 9dc0385db175c8d40be68131f08ce198, type: 3}
+    subtitle: Look for a written melody near the piano. Perhaps someone left you a message.
+    subtitleVerified: 1
+    tone: 1
+    priority: 30
+    cooldown: 45
+    puzzleId: silent-melody
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_02_A
+    clip: {fileID: 8300000, guid: b0b09700c10e224479a9d3b77f927534, type: 3}
+    subtitle: Have you ever wondered what an artist hides beneath the beauty of their work?
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: color-cipher
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_02_B
+    clip: {fileID: 8300000, guid: 72b25f0d07c11a04084862657f97074d, type: 3}
+    subtitle: Examine the artist's notebook. Pay close attention to the colors.
+    subtitleVerified: 1
+    tone: 1
+    priority: 30
+    cooldown: 45
+    puzzleId: color-cipher
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_03_A
+    clip: {fileID: 8300000, guid: 14470b66f3cc6464f816a805d335c7d0, type: 3}
+    subtitle: Even the most powerful king needs someone to protect him.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: chessboard-secret
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_03_B
+    clip: {fileID: 8300000, guid: 666453d06032feb49b1d8a9cbc9ed748, type: 3}
+    subtitle: Take another look at the chessboard. Remember how the knight moves.
+    subtitleVerified: 1
+    tone: 1
+    priority: 30
+    cooldown: 45
+    puzzleId: chessboard-secret
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_04_A
+    clip: {fileID: 8300000, guid: 7ed937a70d87bbf4b8f20ab8d4d6c177, type: 3}
+    subtitle: Something precious was broken long ago. Its pieces are still hidden somewhere in this room.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: lost-masterpiece
+    conditions: 33
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_04_B
+    clip: {fileID: 8300000, guid: 53609f13e26e3854fa9c1351de4aa3ab, type: 3}
+    subtitle: Examine the empty painting frame and its nearby clue. Not every treasure is hidden in plain sight.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: lost-masterpiece
+    conditions: 1
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_05_A
+    clip: {fileID: 8300000, guid: 53a9711c91e403a4a8dd21521544b8c5, type: 3}
+    subtitle: Time has stopped... but its secret has not disappeared.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: frozen-time
+    conditions: 129
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: HINT_05_B
+    clip: {fileID: 8300000, guid: be9126ffe83d44c41846923292e2672c, type: 3}
+    subtitle: Have you examined the mysterious book? Perhaps a magnifying glass could help you read its secrets.
+    subtitleVerified: 1
+    tone: 0
+    priority: 30
+    cooldown: 45
+    puzzleId: frozen-time
+    conditions: 137
+    once: 1
+    maximumQueueAge: 15
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: WRONG_01
+    clip: {fileID: 8300000, guid: bc2a6c63f0d967d448ce75324a27daff, type: 3}
+    subtitle: An interesting choice. A wrong one, unfortunately.
+    subtitleVerified: 1
+    tone: 3
+    priority: 20
+    cooldown: 25
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 5
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: WRONG_02
+    clip: {fileID: 8300000, guid: 00d77eec1e3f67346b772553670f082a, type: 3}
+    subtitle: Oh, dear... I was expecting something a little more convincing.
+    subtitleVerified: 1
+    tone: 3
+    priority: 20
+    cooldown: 25
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 5
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: WRONG_03
+    clip: {fileID: 8300000, guid: e26f2bde48a7a1a499a0e7c4e1462e66, type: 3}
+    subtitle: Not quite. Look again. The answer is closer than you think.
+    subtitleVerified: 1
+    tone: 6
+    priority: 20
+    cooldown: 25
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 5
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: IDLE_01
+    clip: {fileID: 8300000, guid: 07452507203d1364aa212623c10ce80c, type: 3}
+    subtitle: Admiring the furniture, are we? I do hope you have time for that.
+    subtitleVerified: 1
+    tone: 0
+    priority: 10
+    cooldown: 120
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 10
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: IDLE_02
+    clip: {fileID: 8300000, guid: 97acf0d229305194d8b00ba50346965f, type: 3}
+    subtitle: Tick... tock... Every second you spend wondering is a second you will never recover.
+    subtitleVerified: 1
+    tone: 6
+    priority: 10
+    cooldown: 120
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 10
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: TIME_05MIN
+    clip: {fileID: 8300000, guid: 5bc4678b1ca30c64eb0dfc14b49bc33b, type: 3}
+    subtitle: Five minutes remain. I suggest you make them count.
+    subtitleVerified: 1
+    tone: 4
+    priority: 85
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: TIME_02MIN
+    clip: {fileID: 8300000, guid: 9d88ac190ea8f4a42882a6f786c8a198, type: 3}
+    subtitle: Two minutes! The room is becoming rather impatient.
+    subtitleVerified: 1
+    tone: 4
+    priority: 85
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: TIME_01MIN
+    clip: {fileID: 8300000, guid: 7c0fe238bbcd34449b9961d35b1bdf69, type: 3}
+    subtitle: Sixty seconds! Whatever you are planning, now would be an excellent time.
+    subtitleVerified: 1
+    tone: 4
+    priority: 91
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: TIME_30SEC
+    clip: {fileID: 8300000, guid: 2bc521e1c59334c46895424f662abefb, type: 3}
+    subtitle: Thirty seconds! Come on! Do not hesitate now!
+    subtitleVerified: 1
+    tone: 4
+    priority: 93
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: TIME_10SEC
+    clip: {fileID: 8300000, guid: 041a44246c52d364ba734e53ebe36144, type: 3}
+    subtitle: Ten seconds. Will you escape... or become another secret of this room?
+    subtitleVerified: 1
+    tone: 5
+    priority: 95
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: ALL_PUZZLES_SOLVED
+    clip: {fileID: 8300000, guid: d3fd0694fb746df4bbb08fcd33580aab, type: 3}
+    subtitle: Remarkable! All five secrets are yours! Now... the door awaits.
+    subtitleVerified: 1
+    tone: 2
+    priority: 65
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: PADLOCK_WRONG
+    clip: {fileID: 8300000, guid: a11b5e239233a244e9a3b489d082b773, type: 3}
+    subtitle: Wrong combination! And there goes another fifteen seconds.
+    subtitleVerified: 1
+    tone: 3
+    priority: 75
+    cooldown: 25
+    puzzleId: 
+    conditions: 0
+    once: 0
+    maximumQueueAge: 5
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: PADLOCK_UNLOCKED
+    clip: {fileID: 8300000, guid: df7daa9c0578fc94eaac403cee0d1637, type: 3}
+    subtitle: The lock yields! You have earned your chance to leave.
+    subtitleVerified: 1
+    tone: 1
+    priority: 75
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: VICTORY_01
+    clip: {fileID: 8300000, guid: 691ed3a3a779eb145b3b50684755d2f5, type: 3}
+    subtitle: Congratulations, my dear guest! You have escaped. But remember... Some doors are better left unopened.
+    subtitleVerified: 1
+    tone: 6
+    priority: 100
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94
+  - eventId: GAMEOVER_01
+    clip: {fileID: 8300000, guid: 7a352e3ca7e8cc74097a81e68cd8fa95, type: 3}
+    subtitle: Time is up. The room has claimed another secret. Perhaps next time... you will be wiser my petsy guest!
+    subtitleVerified: 1
+    tone: 5
+    priority: 100
+    cooldown: 45
+    puzzleId: 
+    conditions: 0
+    once: 1
+    maximumQueueAge: 0
+    revealCues: []
+    textStartOffset: 0
+    textEndFraction: 0.94

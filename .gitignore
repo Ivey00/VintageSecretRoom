@@ -1,0 +1,52 @@
+# Unity caches and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+*.pdb
+*.mdb
+sysinfo.txt
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+# Local checkpoints and generated demonstration output
+/Backups/
+/Captures/
+# Preserve diagnostic fixtures read by the existing editor checks
+!/Captures/
+/Captures/*
+!/Captures/Phase6/
+/Captures/Phase6/*
+!/Captures/Phase6/access-routes.json
+!/Captures/PianoRelocation/
+/Captures/PianoRelocation/*
+!/Captures/PianoRelocation/before-state.json
+# Local secrets (never ignore Unity metadata or project settings wholesale)
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+*.jks
+credentials.json

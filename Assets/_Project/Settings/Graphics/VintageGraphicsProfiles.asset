@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60e7d755b9ee4d94dbb6237bf9b7f17a, type: 3}
+  m_Name: VintageGraphicsProfiles
+  m_EditorClassIdentifier: Assembly-CSharp::VintageSecretRoom.VintageGraphicsProfile
+  presets:
+  - label: LOW
+    pipeline: {fileID: 11400000, guid: 1262f261d2b10104fbc955dcad2d7490, type: 2}
+    volume: {fileID: 11400000, guid: 21257de78a109f44da3f9b595d024a3c, type: 2}
+    width: 1280
+    height: 720
+    shadowLightBudget: 4
+    shadowResolution: 512
+    renderPercentage: 80
+  - label: MEDIUM
+    pipeline: {fileID: 11400000, guid: 512ae50b6217279408b5873d74785a00, type: 2}
+    volume: {fileID: 11400000, guid: d38a5e181d2960d428d32c86ac5ae374, type: 2}
+    width: 1600
+    height: 900
+    shadowLightBudget: 8
+    shadowResolution: 1024
+    renderPercentage: 90
+  - label: HIGH
+    pipeline: {fileID: 11400000, guid: 39dcb0b989c7f9349a0cbeee722c02b2, type: 2}
+    volume: {fileID: 11400000, guid: cac96b48d9bcb7647953339ac2d912e2, type: 2}
+    width: 1920
+    height: 1080
+    shadowLightBudget: 1000
+    shadowResolution: 1024
+    renderPercentage: 100

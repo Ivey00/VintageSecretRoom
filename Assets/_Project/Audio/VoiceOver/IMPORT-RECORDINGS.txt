@@ -1,0 +1,26 @@
+﻿ELEVENLABS — IMPORTING YOUR OWN RECORDINGS
+
+The architecture and installer are present in source. Complete Phase 7 presentation/audio installation in Unity before assigning voices; its scene installation is currently pending the Unity MCP reconnection.
+
+1. In Unity, after scripts and TMP resources have imported successfully, open VintageRoom_Main outside Play mode. Use:
+   VintageSecretRoom > Phase 7 > Complete presentation and audio installation
+   This prepares NarratorVoiceLibrary.asset and the NarratorManager on Gameplay/Session. It reuses the existing camera, inventory, EventSystem and progress manager.
+2. Read Assets/_Project/Audio/VoiceOver/NarratorScript.tsv. Generate recordings externally with your chosen ElevenLabs voice. Use the subtitle text as the recording script so speech and subtitles agree. Unity does not need an ElevenLabs key and generates no placeholder speech.
+3. Save each recording with the EXACT event ID as its filename stem. Recommended: PCM WAV, mono, 44.1 or 48 kHz. Unity also accepts supported MP3/OGG imports. Examples: INTRO_01.wav, SOLVED_04.wav, TIME_30SEC.wav, GAMEOVER_01.wav. Do not append take numbers, spaces or language suffixes to the final filenames. Keep one file per event ID.
+4. Import into these folders:
+   Introduction/ : INTRO_01, INTRO_02
+   Puzzles/      : SOLVED_01 through SOLVED_05
+   Hints/        : HINT_01_A/B through HINT_05_A/B
+   Reactions/    : WRONG_01/02/03, IDLE_01/02, PADLOCK_WRONG
+   Warnings/     : TIME_05MIN, TIME_02MIN, TIME_01MIN, TIME_30SEC, TIME_10SEC
+   Ending/       : ALL_PUZZLES_SOLVED, PADLOCK_UNLOCKED, VICTORY_01, GAMEOVER_01
+   All paths are under Assets/_Project/Audio/VoiceOver/.
+5. Two additional contextual entries are provided: HINT_04_ASSEMBLY and HINT_05_TIME. Their recordings are optional; keep their exact names if supplied. All 32 requested IDs are supported, plus these two variants.
+6. Run VintageSecretRoom > Phase 7 > Associate voice clips by event ID.
+   It searches the VoiceOver folders and associates AudioClips by filename stem, case-insensitively. Missing filenames leave existing manual references untouched. Avoid duplicate stems across folders.
+7. Select Assets/_Project/Audio/VoiceOver/NarratorVoiceLibrary.asset. Each entry exposes its event ID, AudioClip, subtitle, tone, priority, cooldown, puzzle identifier, conditions and once-only setting. Manual clip assignment is also supported. Edit subtitle and recording together if changing a line.
+8. Test playback and volume in Play mode. Master, Narrator, Music and SFX controls persist locally. Subtitles can be toggled. Missing voice clips use their configured subtitle duration and do not block gameplay or require a network connection. Intro can be skipped.
+
+Priorities: reactions 5-10, hints 20, padlock refusal 30, introduction 35, puzzle completion 40, all secrets 45, unlock 50, warnings 60-90, ending 100. Higher-priority events preempt lower-priority narration; queued conditions are checked again before playback. Repeated incorrect reactions have a shared cooldown.
+
+Audio music slots are separate from narration. Assign licensed calmMusic and tensionMusic clips to AudioDirector when available; the controller crossfades with tension and ducks during narration. These clips are intentionally not downloaded or replaced with unrelated piano samples. Mixer/foley assets are created by the installer and still require live Unity validation.

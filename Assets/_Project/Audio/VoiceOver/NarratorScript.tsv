@@ -1,0 +1,33 @@
+Event ID	Subtitle (literal \\n denotes an original paragraph break)
+INTRO_01	Ah... you're finally awake.\n\nWelcome, my dear guest, to a world crafted by the rather intriguing mind of Firdaous Bakkali.\n\nQuite an imagination she has, wouldn't you agree?\n\nOh... you've noticed that the door is locked, haven't you?\n\nHow terribly unfortunate.\n\nNow... let's see if you're clever enough to escape her creation.
+INTRO_02	Five secrets. One door. Fifteen minutes. Show me what you're capable of. And remember... time is not your friend. Let the game begin.
+SOLVED_01	Ah, music! Even after all these years, it remembers. One secret revealed.
+SOLVED_02	A keen eye! How refreshing. Most people look without truly seeing.
+SOLVED_03	The king survives! Perhaps you are a better strategist than I imagined.
+SOLVED_04	Magnificent! A masterpiece restored! Beauty does have a way of surviving.
+SOLVED_05	Time remembers what we choose to forget. Another secret is yours.
+HINT_01_A	Listen carefully... Some secrets are not written in words, but in music.
+HINT_01_B	Look for a written melody near the piano. Perhaps someone left you a message.
+HINT_02_A	Have you ever wondered what an artist hides beneath the beauty of their work?
+HINT_02_B	Examine the artist's notebook. Pay close attention to the colors.
+HINT_03_A	Even the most powerful king needs someone to protect him.
+HINT_03_B	Take another look at the chessboard. Remember how the knight moves.
+HINT_04_A	Something precious was broken long ago. Its pieces are still hidden somewhere in this room.
+HINT_04_B	Examine the empty painting frame and its nearby clue. Not every treasure is hidden in plain sight.
+HINT_05_A	Time has stopped... but its secret has not disappeared.
+HINT_05_B	Have you examined the mysterious book? Perhaps a magnifying glass could help you read its secrets.
+WRONG_01	An interesting choice. A wrong one, unfortunately.
+WRONG_02	Oh, dear... I was expecting something a little more convincing.
+WRONG_03	Not quite. Look again. The answer is closer than you think.
+IDLE_01	Admiring the furniture, are we? I do hope you have time for that.
+IDLE_02	Tick... tock... Every second you spend wondering is a second you will never recover.
+TIME_05MIN	Five minutes remain. I suggest you make them count.
+TIME_02MIN	Two minutes! The room is becoming rather impatient.
+TIME_01MIN	Sixty seconds! Whatever you are planning, now would be an excellent time.
+TIME_30SEC	Thirty seconds! Come on! Do not hesitate now!
+TIME_10SEC	Ten seconds. Will you escape... or become another secret of this room?
+ALL_PUZZLES_SOLVED	Remarkable! All five secrets are yours! Now... the door awaits.
+PADLOCK_WRONG	Wrong combination! And there goes another fifteen seconds.
+PADLOCK_UNLOCKED	The lock yields! You have earned your chance to leave.
+VICTORY_01	Congratulations, my dear guest! You have escaped. But remember... Some doors are better left unopened.
+GAMEOVER_01	Time is up. The room has claimed another secret. Perhaps next time... you will be wiser my petsy guest!

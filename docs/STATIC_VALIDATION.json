@@ -1,0 +1,577 @@
+{
+    "date":  "2026-12-16",
+    "method":  "Static text inspection; package GUID resolution uses the installed Library/PackageCache. Does not prove runtime behavior or imported subasset fileIDs.",
+    "assetFiles":  1508,
+    "scripts":  76,
+    "scenes":  [
+                   "Assets/Same Gev Dudios/Sci-Fi Robots Bundle/Scenes/Demo.unity",
+                   "Assets/Scenes/SampleScene.unity",
+                   "Assets/ZNS3D/Vintage Living Room Game Pack/Demo/All_Prefabs.unity",
+                   "Assets/ZNS3D/Vintage Living Room Game Pack/Demo/Demo_Scene.unity",
+                   "Assets/_Project/Scenes/VintageRoom_Main.unity"
+               ],
+    "prefabs":  77,
+    "duplicateGuids":  [
+
+                       ],
+    "missingAssetMetas":  [
+
+                          ],
+    "missingFolderMetas":  [
+
+                           ],
+    "orphanMetas":  [
+
+                    ],
+    "unresolvedGuidReferences":  [
+                                     {
+                                         "file":  "Assets/_Project/Materials/CustomModels/Library_painted-wall-fragment-1.mat",
+                                         "guid":  "bc2b03c26d6023840b8d567ccc9214bc"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Materials/CustomModels/Library_painted-wall-fragment-2.mat",
+                                         "guid":  "8ca2dd30ec901214d97b4c8e2d327821"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Materials/CustomModels/Library_painted-wall-fragment-3.mat",
+                                         "guid":  "4e2ddf11b64da8b4d97773ff6b46c698"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Prefabs/ModelLibrary/12-38mm (repaired).prefab",
+                                         "guid":  "68d5842057a8d3b43a64ee172892d85d"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Prefabs/ModelLibrary/1-38mm (repaired).prefab",
+                                         "guid":  "7d4e29d56dfa39f49bf05676e89f5350"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Prefabs/ModelLibrary/2-38mm (repaired).prefab",
+                                         "guid":  "62cf0770977608744836d2d6b77cad62"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Scenes/VintageRoom_Main.unity",
+                                         "guid":  "6746693821b225441b934cdc0ac4a5ac"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Settings/Global Volume Profile.asset",
+                                         "guid":  "54a3a0570aebe8949bec4966f1376581"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Settings/Graphics/HIGH_Volume.asset",
+                                         "guid":  "54a3a0570aebe8949bec4966f1376581"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Settings/Graphics/LOW_Volume.asset",
+                                         "guid":  "54a3a0570aebe8949bec4966f1376581"
+                                     },
+                                     {
+                                         "file":  "Assets/_Project/Settings/Graphics/MEDIUM_Volume.asset",
+                                         "guid":  "54a3a0570aebe8949bec4966f1376581"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                         "guid":  "0fd9ee276a1023e439cf7a9c393195fa"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                         "guid":  "5a00a63fdd6bd2a45ab1f2d869305ffd"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                         "guid":  "60f3b30c03e6ba64d9a27dc9dba8f28d"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                         "guid":  "74955a4b0b4243bc87231e8b59ed9140"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "03cfc4915c15d504a9ed85ecc404e607"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "24ec0e140fb444a44ab96ee80844e18e"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "53a11f4ebaebf4049b3638ef78dc9664"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "57d7c4c16e2765b47a4d2069b311bffe"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "8f96cd657dc40064aa21efcc7e50a2e7"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "b9a23f869c4fd45f19c5ada54dd82176"
+                                     },
+                                     {
+                                         "file":  "Assets/Settings/PC_Renderer.asset",
+                                         "guid":  "e5c6678ed2aaa91408dd3df699057aae"
+                                     },
+                                     {
+                                         "file":  "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+                                         "guid":  "c41005c129ba4d66911b75229fd70b45"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                         "guid":  "06397f605c749fe4dbe2df4bbd1ef4a1"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                         "guid":  "0e6cf5671577b7344ba25c25b4346ce4"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                         "guid":  "6fde0a8ac3e6b482c95fa602e65ab045"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                         "guid":  "f1e95aa6d658d694785bfde37c857fff"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Vintage Living Room Game Pack/Demo/Demo_Scene.unity",
+                                         "guid":  "6746693821b225441b934cdc0ac4a5ac"
+                                     },
+                                     {
+                                         "file":  "Assets/ZNS3D/Vintage Living Room Game Pack/Demo/Demo_Scene/Global Volume Profile.asset",
+                                         "guid":  "54a3a0570aebe8949bec4966f1376581"
+                                     }
+                                 ],
+    "missingScriptCandidates":  [
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "60f3b30c03e6ba64d9a27dc9dba8f28d",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "0fd9ee276a1023e439cf7a9c393195fa",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "5a00a63fdd6bd2a45ab1f2d869305ffd",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "74955a4b0b4243bc87231e8b59ed9140",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    },
+                                    {
+                                        "file":  "Assets/Settings/DefaultVolumeProfile.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "f1e95aa6d658d694785bfde37c857fff",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "6fde0a8ac3e6b482c95fa602e65ab045",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "0e6cf5671577b7344ba25c25b4346ce4",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "f1e95aa6d658d694785bfde37c857fff",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "f1e95aa6d658d694785bfde37c857fff",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "06397f605c749fe4dbe2df4bbd1ef4a1",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "06397f605c749fe4dbe2df4bbd1ef4a1",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "0e6cf5671577b7344ba25c25b4346ce4",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "f1e95aa6d658d694785bfde37c857fff",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "06397f605c749fe4dbe2df4bbd1ef4a1",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "0e6cf5671577b7344ba25c25b4346ce4",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "Assets/ZNS3D/Prefabs/GameObjectTimeline.playable",
+                                        "guid":  "0e6cf5671577b7344ba25c25b4346ce4",
+                                        "fileID":  "11500000"
+                                    },
+                                    {
+                                        "file":  "ProjectSettings/PackageManagerSettings.asset",
+                                        "guid":  "0000000000000000e000000000000000",
+                                        "fileID":  "13964"
+                                    },
+                                    {
+                                        "file":  "ProjectSettings/ProjectAuditorSettings.asset",
+                                        "guid":  "",
+                                        "fileID":  "0"
+                                    }
+                                ],
+    "unresolvedLocalFileIds":  [
+
+                               ],
+    "filesAtLeast100MiB":  [
+
+                           ],
+    "potentialSecretFiles":  [
+
+                             ],
+    "secretScanFileCount":  112,
+    "scriptInventory":  [
+                            {
+                                "file":  "Assets/TutorialInfo/Readme.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/TutorialInfo/Editor/ReadmeEditor.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/ChestLidPlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/FrozenTimePlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/KeeperDialoguePlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/KeeperNarratorPlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/KeeperSubtitlePlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/LostMasterpiecePlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/Phase2PlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/Phase7PlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Diagnostics/PianoRelocationPlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/AntiqueChestLidFix.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/FrozenTimeSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/KeeperNarratorSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/KeeperSubtitleRegistration.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/LostMasterpieceSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/MasterpieceAssets.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/NavigationCollisionFix.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/PerformanceProbe.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/PerformanceSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/Phase2Setup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/Phase7Capture.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/Phase7Setup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/PianoAudioGenerator.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Editor/PianoRelocationMaintenance.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Interaction/Interactable.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Interaction/PlayerInteractor.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/AudioDirector.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/ContextualHintDirector.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/CountdownTimer.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/GameManager.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/GameplaySession.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/GameSettings.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/GraphicsQualityController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/InventoryManager.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/NarratorManager.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/NarratorVoiceLibrary.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/PuzzleProgressManager.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Managers/VintageGraphicsProfile.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Player/VintageFirstPersonController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/AntiqueChestInteraction.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessboardGrid.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessboardPlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessboardPuzzle.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessClue.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessMoveValidator.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessPiece.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ChessSquare.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/CollectibleItem.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ColorCipherPlayChecks.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/ColorCipherPuzzle.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/EscapeDoorController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/EscapeThreshold.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/FinalPadlockPuzzle.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/FrozenTimeInspection.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/FrozenTimePuzzle.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/LostMasterpiecePuzzle.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/MagnifyingGlassInspection.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/MasterpieceClue.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/PaintingFragment.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/PaintingSlot.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/PianoKey.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/SecretLetter.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/SilentMelodyPiano.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/WatchHandController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/WatchTimeValidator.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/Editor/ChessboardSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/Scripts/Puzzles/Editor/ColorCipherSetup.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/GameHUDController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/MenuController.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/VintageUI.cs",
+                                "serializedReference":  true
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/VintageUI.FrozenTime.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/VintageUI.Masterpiece.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/VintageUI.Padlock.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/Narrator/AudioTimedTypewriter.cs",
+                                "serializedReference":  false
+                            },
+                            {
+                                "file":  "Assets/_Project/UI/Narrator/KeeperDialoguePresenter.cs",
+                                "serializedReference":  true
+                            }
+                        ]
+}

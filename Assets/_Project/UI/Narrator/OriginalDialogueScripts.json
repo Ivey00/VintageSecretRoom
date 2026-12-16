@@ -1,0 +1,133 @@
+﻿{
+    "source":  "User original ElevenLabs scripts supplied 2026-12-03; no ASR",
+    "entries":  [
+                    {
+                        "eventId":  "INTRO_01",
+                        "subtitle":  "Ah... you\u0027re finally awake.\n\nWelcome, my dear guest, to a world crafted by the rather intriguing mind of Firdaous Bakkali.\n\nQuite an imagination she has, wouldn\u0027t you agree?\n\nOh... you\u0027ve noticed that the door is locked, haven\u0027t you?\n\nHow terribly unfortunate.\n\nNow... let\u0027s see if you\u0027re clever enough to escape her creation."
+                    },
+                    {
+                        "eventId":  "INTRO_02",
+                        "subtitle":  "Five secrets. One door. Fifteen minutes. Show me what you\u0027re capable of. And remember... time is not your friend. Let the game begin."
+                    },
+                    {
+                        "eventId":  "SOLVED_01",
+                        "subtitle":  "Ah, music! Even after all these years, it remembers. One secret revealed."
+                    },
+                    {
+                        "eventId":  "SOLVED_02",
+                        "subtitle":  "A keen eye! How refreshing. Most people look without truly seeing."
+                    },
+                    {
+                        "eventId":  "SOLVED_03",
+                        "subtitle":  "The king survives! Perhaps you are a better strategist than I imagined."
+                    },
+                    {
+                        "eventId":  "SOLVED_04",
+                        "subtitle":  "Magnificent! A masterpiece restored! Beauty does have a way of surviving."
+                    },
+                    {
+                        "eventId":  "SOLVED_05",
+                        "subtitle":  "Time remembers what we choose to forget. Another secret is yours."
+                    },
+                    {
+                        "eventId":  "HINT_01_A",
+                        "subtitle":  "Listen carefully... Some secrets are not written in words, but in music."
+                    },
+                    {
+                        "eventId":  "HINT_01_B",
+                        "subtitle":  "Look for a written melody near the piano. Perhaps someone left you a message."
+                    },
+                    {
+                        "eventId":  "HINT_02_A",
+                        "subtitle":  "Have you ever wondered what an artist hides beneath the beauty of their work?"
+                    },
+                    {
+                        "eventId":  "HINT_02_B",
+                        "subtitle":  "Examine the artist\u0027s notebook. Pay close attention to the colors."
+                    },
+                    {
+                        "eventId":  "HINT_03_A",
+                        "subtitle":  "Even the most powerful king needs someone to protect him."
+                    },
+                    {
+                        "eventId":  "HINT_03_B",
+                        "subtitle":  "Take another look at the chessboard. Remember how the knight moves."
+                    },
+                    {
+                        "eventId":  "HINT_04_A",
+                        "subtitle":  "Something precious was broken long ago. Its pieces are still hidden somewhere in this room."
+                    },
+                    {
+                        "eventId":  "HINT_04_B",
+                        "subtitle":  "Examine the empty painting frame and its nearby clue. Not every treasure is hidden in plain sight."
+                    },
+                    {
+                        "eventId":  "HINT_05_A",
+                        "subtitle":  "Time has stopped... but its secret has not disappeared."
+                    },
+                    {
+                        "eventId":  "HINT_05_B",
+                        "subtitle":  "Have you examined the mysterious book? Perhaps a magnifying glass could help you read its secrets."
+                    },
+                    {
+                        "eventId":  "WRONG_01",
+                        "subtitle":  "An interesting choice. A wrong one, unfortunately."
+                    },
+                    {
+                        "eventId":  "WRONG_02",
+                        "subtitle":  "Oh, dear... I was expecting something a little more convincing."
+                    },
+                    {
+                        "eventId":  "WRONG_03",
+                        "subtitle":  "Not quite. Look again. The answer is closer than you think."
+                    },
+                    {
+                        "eventId":  "IDLE_01",
+                        "subtitle":  "Admiring the furniture, are we? I do hope you have time for that."
+                    },
+                    {
+                        "eventId":  "IDLE_02",
+                        "subtitle":  "Tick... tock... Every second you spend wondering is a second you will never recover."
+                    },
+                    {
+                        "eventId":  "TIME_05MIN",
+                        "subtitle":  "Five minutes remain. I suggest you make them count."
+                    },
+                    {
+                        "eventId":  "TIME_02MIN",
+                        "subtitle":  "Two minutes! The room is becoming rather impatient."
+                    },
+                    {
+                        "eventId":  "TIME_01MIN",
+                        "subtitle":  "Sixty seconds! Whatever you are planning, now would be an excellent time."
+                    },
+                    {
+                        "eventId":  "TIME_30SEC",
+                        "subtitle":  "Thirty seconds! Come on! Do not hesitate now!"
+                    },
+                    {
+                        "eventId":  "TIME_10SEC",
+                        "subtitle":  "Ten seconds. Will you escape... or become another secret of this room?"
+                    },
+                    {
+                        "eventId":  "ALL_PUZZLES_SOLVED",
+                        "subtitle":  "Remarkable! All five secrets are yours! Now... the door awaits."
+                    },
+                    {
+                        "eventId":  "PADLOCK_WRONG",
+                        "subtitle":  "Wrong combination! And there goes another fifteen seconds."
+                    },
+                    {
+                        "eventId":  "PADLOCK_UNLOCKED",
+                        "subtitle":  "The lock yields! You have earned your chance to leave."
+                    },
+                    {
+                        "eventId":  "VICTORY_01",
+                        "subtitle":  "Congratulations, my dear guest! You have escaped. But remember... Some doors are better left unopened."
+                    },
+                    {
+                        "eventId":  "GAMEOVER_01",
+                        "subtitle":  "Time is up. The room has claimed another secret. Perhaps next time... you will be wiser my petsy guest!"
+                    }
+                ]
+}
