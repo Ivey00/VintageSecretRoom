@@ -6,6 +6,12 @@ Vintage Secret Room est un jeu d'évasion en 3D développé sous Unity et C#. Le
 
 Ce document décrit le code et les configurations présents dans le projet. Une fonctionnalité implémentée n'est pas automatiquement une fonctionnalité validée en jeu. Lors de la préparation du 16 décembre 2026, Unity a refusé le démarrage batch faute de licence valide, avant compilation. Les contrôles statiques et leurs limites figurent dans [le rapport de validation](docs/VALIDATION_REPORT.md) ; les essais à filmer sont décrits dans [le guide vidéo](docs/VIDEO_TESTING_GUIDE.md).
 
+Les captures fournies pour cette documentation illustrent l'introduction, les cinq énigmes et la fin d'une partie. Elles montrent les états affichés lors de cette démonstration ; elles ne remplacent pas les résultats détaillés des tests du projet.
+
+![Introduction de Vintage Secret Room avec le décor du salon, le crédit de création et le dialogue du Keeper](docs/images/intro.png)
+
+*Vue d'ensemble de la pièce pendant l'introduction, avec le portrait du Keeper, ses sous-titres et le bouton permettant de passer la séquence.*
+
 ## 2. Objectifs
 
 - Construire une expérience d'exploration à la première personne dans un décor vintage.
@@ -187,13 +193,25 @@ L'accueil propose `New Game`, `How to Play`, `Settings` et `Quit Game`. L'introd
 
 La lettre fournit l'indice de la mélodie. Les touches du piano peuvent être cliquées en inspection et jouent leur échantillon s'il est affecté. La séquence attendue est **C, E, G, D**. Une erreur affiche un retour, compte une tentative puis efface la phrase après un délai. La réussite fournit le premier chiffre **7**. Le déplacement du joueur est bloqué pendant le gros plan et la caméra revient à sa position à la fermeture.
 
+![Piano de la première énigme avec l'invite à appuyer sur E pour jouer](docs/images/enigme-1.png)
+
+*Le piano dans le décor : l'invite d'interaction apparaît lorsque le joueur le vise. Le HUD affiche le temps restant et les cinq emplacements de chiffres.*
+
 ### Color Cipher — carnet de couleurs
 
 Le carnet expose une étude botanique et un échantillon peint dans l'interface. Les choix reconnus sont Red, Blue, Yellow et Green. **Blue** est la réponse codée : elle fournit le deuxième chiffre **4**. Les autres choix reconnus donnent un retour d'erreur et augmentent les tentatives. Il ne s'agit pas d'une analyse automatique des couleurs de l'image.
 
+![Carnet Color Cipher montrant une illustration de fleurs bleues et quatre réponses de couleur](docs/images/enigme-2.png)
+
+*L'inspection du carnet présente l'illustration et les choix Red, Blue, Yellow et Green. Sur cette capture, le premier chiffre a déjà été obtenu.*
+
 ### Chessboard Secret — cavalier
 
 Le joueur consulte l'indice, sélectionne le cavalier blanc en **C3**, puis choisit une case. Le validateur accepte les mouvements en L à l'intérieur de l'échiquier. L'unique solution de cette épreuve est **C3 → E2**, avec une règle supplémentaire de protection à proximité du roi indiquée par le parchemin. Un autre coup en L anime le cavalier puis le ramène au départ. La réussite masque la menace et fournit le troisième chiffre **2**. Le code ne constitue pas un moteur complet de règles d'échecs.
+
+![Échiquier en inspection avec le cavalier sélectionné et les cases de destination mises en évidence](docs/images/enigme-3.png)
+
+*La vue rapprochée permet de sélectionner le cavalier puis une destination. Le message inférieur confirme la sélection et rappelle de choisir une case marquée.*
 
 ### Lost Masterpiece — clé, coffre, fragments et tableau
 
@@ -201,9 +219,41 @@ L'inventaire enregistre les objets par identifiant. Les fragments sont présent�
 
 Le joueur collecte les trois fragments, ouvre le cadre, sélectionne un fragment disponible et clique l'emplacement correspondant. Un mauvais emplacement ne consomme pas le fragment ; un emplacement déjà rempli refuse un second placement. Chaque bonne association anime la pièce et l'enregistre comme placée. Trois placements fournissent le quatrième chiffre **9** et un effet de restauration.
 
+![Fragment de tableau près du gramophone avec une invite de collecte](docs/images/enigme-4-1.png)
+
+*Un fragment est repérable dans le salon et peut être collecté avec E.*
+
+![Fragment sur une étagère et message indiquant deux fragments collectés sur trois](docs/images/enigme-4-2.png)
+
+*Le message « Painting fragment collected. 2/3 » indique l'avancement de la collecte.*
+
+![Clé ancienne près du téléviseur avec une notification de collecte](docs/images/enigme-4-4.png)
+
+*La clé ancienne est associée à l'ouverture du coffre ; la capture affiche sa notification de collecte.*
+
+![Coffre ouvert contenant un fragment de tableau accessible à la collecte](docs/images/enigme-4-3.png)
+
+*Le coffre ouvert laisse apparaître le fragment caché et son invite d'interaction.*
+
+![Interface de restauration avec trois fragments disponibles, un cadre vide et un message de mauvais placement](docs/images/enigme-4-5.png)
+
+*Les trois fragments sont disponibles dans l'interface. Cette capture montre un placement refusé : « This fragment does not fit here. », avec aucun emplacement encore restauré.*
+
 ### Frozen Time — livre, loupe et montre
 
 La loupe est un objet de l'inventaire. Dans le livre, l'activation de la lentille exige sa collecte ; elle révèle une inscription en suivant la souris dans les limites de la page. Le texte indique **6 h 15**. Les commandes de montre changent l'heure d'une unité et les minutes par pas de cinq, avec animation des aiguilles. La confirmation d'une heure incorrecte donne un retour d'erreur ; **6:15** fournit le cinquième chiffre **6**. La lecture de l'indice sert au suivi contextuel, mais `Confirm()` valide l'heure sans exiger explicitement `ClueRead` : ne pas présenter la lecture comme une condition technique de réussite.
+
+![Livre mystérieux posé sur une table avec l'invite à l'examiner](docs/images/enigme-5.png)
+
+*Le livre mystérieux constitue le support de l'indice de l'heure à retrouver.*
+
+![Inscription du livre révélée dans la lentille de la loupe](docs/images/enigme-5-2.png)
+
+*L'inspection du livre propose l'utilisation de la loupe ; la lentille révèle une partie de l'inscription.*
+
+![Montre en inspection avec commandes des aiguilles et retour indiquant une heure incorrecte](docs/images/enigme-5-3.png)
+
+*Les boutons ajustent les heures et les minutes avant confirmation. La capture montre une tentative incorrecte, signalée par « Time remains frozen. Look closer at the clue. ».*
 
 ### Compte à rebours, pause et défaite
 
@@ -218,6 +268,18 @@ La scène configure **900 secondes**. Le compteur continue pendant les énigmes 
 ### Cadenas, porte et victoire
 
 Les cinq molettes composent **74296**, dans l'ordre piano, couleurs, échecs, tableau, montre. La confirmation exige aussi les cinq énigmes résolues ; connaître le code seul ne suffit pas. Un refus retire **15 secondes**, y compris si le code est correct avant la fin des énigmes. La réussite anime l'anse. Le joueur ferme l'inspection, actionne la porte et franchit son seuil ; ouvrir la porte seul ne termine pas la partie. Le franchissement arrête le compteur, lance une transition de caméra et conduit à la victoire.
+
+![Porte de sortie et cadenas avec cinq énigmes terminées et les chiffres 7, 4, 2, 9 et 6 affichés dans le HUD](docs/images/end-game.png)
+
+*Les cinq énigmes sont indiquées comme terminées. Le joueur peut examiner le mécanisme final sur la porte.*
+
+![Cadenas déverrouillé avec l'anse relevée et la combinaison 74296 dans l'interface](docs/images/end-game-2.png)
+
+*Le cadenas est ouvert ; le message « The padlock opens. The door awaits. » invite à poursuivre vers la sortie.*
+
+![Écran de victoire Escape successful avec le bilan de la partie et les boutons Play Again et Main Menu](docs/images/end-game-3.png)
+
+*L'écran de victoire fourni affiche cinq énigmes résolues sur cinq, quatre tentatives incorrectes, un temps de réalisation de 06:55 et 08:06 restantes. Ces valeurs correspondent à la partie illustrée.*
 
 ### Réglages, bilan et nouvelle partie
 
